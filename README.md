@@ -1,91 +1,46 @@
-<h1 align="center">
-  <a href="https://github.com/K2cr2O1">
-    <img src="https://avatars.githubusercontent.com/u/71297255?v=4&size=120" width="120" alt="K2cr2O1"/>
-  </a>
-  <br/>
-  镀铬酸钾 <span style="color:#f4b400">K₂Cr₂O₇</span>
-</h1>
+# 朱冠亮 · 镀铬酸钾（K2Cr2O1）
 
-<div align="center">
-
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:2221577113@qq.com)
-[![QQ](https://img.shields.io/badge/QQ-12B7F5?style=flat-square&logo=tencent-qq&logoColor=white)](https://wpa.qq.com/msgrd?v=3&uin=2221577113&site=qqq&menu=yes)
-[![Bilibili](https://img.shields.io/badge/Bilibili-00A1D6?style=flat-square&logo=bilibili&logoColor=white)](https://space.bilibili.com/388937043)
-[![X](https://img.shields.io/badge/X-1DA1F2?style=flat-square&logo=x&logoColor=white)](https://x.com/K2Cr04)
-
-</div>
-
-<img src="https://readme-typing-svg.demolab.com/?lines=DOGSOHA+HARE+!;&center=true&width=1000&height=50&size=32&font=Righteous"/>
-
-## 📊 Statistic
-
-<div align="center">
-  <table border="0">
-    <tr>
-      <td width="50%" valign="top">
-        <img src="https://github.com/K2cr2O1/K2cr2O1/blob/main/left.svg" width="100%" />
-      </td>
-      <td width="50%" valign="top">
-        <img src="https://github.com/K2cr2O1/K2cr2O1/blob/main/right.svg" width="100%" />
-      </td>
-    </tr>
-  </table>
-</div>
-
-## 🐍 Snake
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/K2cr2O1/K2cr2O1/output/snake.svg"/>
-    <img src="https://raw.githubusercontent.com/K2cr2O1/K2cr2O1/output/snake.svg" width="70%"/>
-  </picture>
-</div>
-
-### 🛠️ Tech Stack
-
-**Languages & Frameworks**
-
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,go,rust,c,java,js,ts,bash,django,fastapi,nodejs,react,vue,flutter" />
-  </a>
-</p>
-
-**Infrastructure & Tools**
-
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,nginx,mysql,postgres,mongodb,redis,git,androidstudio,pnpm,ps" />
-  </a>
-</p>
+西安 · 求职方向：Linux 运维 / IT 技术支持 / 系统运维助理
+自考在读（预计 2028 年 6 月毕业）· 可随时到岗
 
 ---
 
-### 🐾 About Me
+## 关于我
 
-- **Server Administrator** — Managing Minecraft and Proxy Network.
-- **Current Goal** — Learning **Golang** and **Rust**.
-- **Fun Fact** — 福瑞控 (Furry).
-- 我只是一个 25 年下半年接触全栈的全占程序员
+自学出身，没有正式工作经历，这点我不掩饰。
 
-**My Friends**
+技术主要靠自己搭环境、踩坑、修坑攒出来的：自己的机器、云主机、家里的网络，都是实际在跑、实际出过故障、也实际修过的。下面列出来的仓库是真实在用的东西，不是跟着教程敲的练习。
 
-**MaybeNone**
+我目前能独立做的，是基础运维这一类活；复杂排障和团队协作流程还需要在实践中补。
 
 ---
 
-### 💻 Coding Activity (via Wakapi)
+## 技术栈
 
-<!--START_SECTION:waka-->
+**能独立完成**
 
-```txt
-From: 13 December 2025 - To: 12 September 2026
+Linux（Arch / Debian / Ubuntu / Fedora）· Shell 脚本 · Nginx · MySQL/MariaDB · Docker 与 Compose · SSH 与防火墙 · 备份与恢复 · 日志排查
 
-Python            52 hrs 56 mins        ███████████████░░░░░░░░░░   59.88 %
-Html              10 hrs 14 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.58 %
-Markdown          4 hrs 58 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   05.63 %
-YAML              3 hrs 29 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.95 %
-Unknown           2 hrs 52 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.25 %
-```
+**接触过，还需要指导**
 
-<!--END_SECTION:waka-->
+K3s / Kubernetes · OpenWrt 软路由 · Prometheus / Grafana · Python · Android 开发
+
+**正在学**
+
+Go · Rust
+
+---
+
+## 可以看的仓库
+
+| 仓库 | 说明 |
+|---|---|
+| [DopplerSpeedometer](https://github.com/K2cr2O1/DopplerSpeedometer) | Android 原生测速应用：GNSS 多普勒 + 位置回归 + IMU 融合，支持高铁 / 火车 / 飞机模式 |
+| [OPENWRT-ONECLOUD-](https://github.com/K2cr2O1/OPENWRT-ONECLOUD-) | OpenWrt 相关配置与脚本 |
+| [aic8800-build](https://github.com/K2cr2O1/aic8800-build) | 无线网卡驱动构建脚本 |
+
+---
+
+## 联系
+
+邮箱：orangeyellow.1225@qq.com
